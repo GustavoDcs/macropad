@@ -4,3 +4,5 @@ obj/
 packages/
 *.user
 *.bin/
+node_modules/
+dist/

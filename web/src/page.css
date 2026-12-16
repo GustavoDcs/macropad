@@ -1,0 +1,28 @@
+/* Only for the standalone page. The component's own styles are in style.css. */
+:root {
+  color-scheme: light dark;
+  background: #eef0f4;
+  color: #15171c;
+  font:
+    400 16px/1.5 system-ui,
+    sans-serif;
+}
+body {
+  margin: 0;
+}
+main {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: clamp(20px, 5vw, 56px) clamp(12px, 4vw, 32px);
+}
+h1 {
+  margin: 0 0 20px;
+  font-size: 28px;
+  letter-spacing: -0.03em;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    background: #101216;
+    color: #f1f2f4;
+  }
+}
